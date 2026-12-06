@@ -1,5 +1,7 @@
 # ModelDNA by Rubyn AI
 
+🇬🇧 [English version](README.en.md)
+
 Lokales Labor zum **Benchmarking, Profiling und zur strukturierten Evaluierung von LLMs**, die über [Ollama](https://ollama.com) (optional auch llama.cpp) auf dem eigenen Rechner laufen. Keine Cloud nötig, alle Ergebnisse landen in einer lokalen SQLite-Datenbank.
 
 ## Was ModelDNA macht
