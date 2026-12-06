@@ -6,9 +6,9 @@ Local lab for **benchmarking, profiling and structured evaluation of LLMs** runn
 
 ## 🎬 Demo video
 
-[![ModelDNA – all features, watch the video](https://img.youtube.com/vi/3n8nLOzD9QM/hqdefault.jpg)](https://youtu.be/3n8nLOzD9QM)
+[![ModelDNA – all features, watch the video](https://img.youtube.com/vi/EFpi6NY6OUY/hqdefault.jpg)](https://youtu.be/EFpi6NY6OUY)
 
-**All features in 3½ minutes:** test lab, comparison arena, 21-model comparison, cohort screening, reports – https://youtu.be/3n8nLOzD9QM
+**All features in 3½ minutes:** test lab, comparison arena, 21-model comparison, cohort screening, reports – https://youtu.be/EFpi6NY6OUY
 
 ## What ModelDNA does
 

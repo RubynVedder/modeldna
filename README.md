@@ -6,9 +6,9 @@ Lokales Labor zum **Benchmarking, Profiling und zur strukturierten Evaluierung v
 
 ## 🎬 Demo-Video
 
-[![ModelDNA – alle Funktionen, Video ansehen](https://img.youtube.com/vi/3n8nLOzD9QM/hqdefault.jpg)](https://youtu.be/3n8nLOzD9QM)
+[![ModelDNA – alle Funktionen, Video ansehen](https://img.youtube.com/vi/EFpi6NY6OUY/hqdefault.jpg)](https://youtu.be/EFpi6NY6OUY)
 
-**Alle Funktionen in 3½ Minuten:** Prüflabor, Vergleichs-Arena, 21-Modelle-Vergleich, Kohorten-Screening, Berichte – https://youtu.be/3n8nLOzD9QM
+**Alle Funktionen in 3½ Minuten:** Prüflabor, Vergleichs-Arena, 21-Modelle-Vergleich, Kohorten-Screening, Berichte – https://youtu.be/EFpi6NY6OUY
 
 ## Was ModelDNA macht
 
