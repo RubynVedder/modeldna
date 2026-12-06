@@ -4,6 +4,12 @@
 
 Local lab for **benchmarking, profiling and structured evaluation of LLMs** running on your own machine via [Ollama](https://ollama.com) (optionally llama.cpp). No cloud required – all results go into a local SQLite database.
 
+## 🎬 Demo video
+
+[![ModelDNA – all features, watch the video](https://img.youtube.com/vi/3n8nLOzD9QM/hqdefault.jpg)](https://youtu.be/3n8nLOzD9QM)
+
+**All features in 3½ minutes:** test lab, comparison arena, 21-model comparison, cohort screening, reports – https://youtu.be/3n8nLOzD9QM
+
 ## What ModelDNA does
 
 | Area | Content |
