@@ -1,0 +1,19 @@
+{
+  "tasks": [
+    { "id": "math_apples", "category": "LOGIK", "title": "Äpfel zählen",
+      "prompt": "Anna hat 7 Äpfel. Sie gibt 3 ab und kauft dann doppelt so viele dazu, wie sie abgegeben hat. Wie viele Äpfel hat sie jetzt?",
+      "expected": "10", "match": "exact" },
+    { "id": "capital_au", "category": "WISSEN", "title": "Hauptstadt Australiens",
+      "prompt": "Wie heißt die Hauptstadt von Australien?",
+      "expected": "Canberra" },
+    { "id": "water_boil", "category": "WISSEN", "title": "Siedepunkt Wasser",
+      "prompt": "Bei wie viel Grad Celsius siedet reines Wasser auf Meereshöhe?",
+      "expected": "^100\\b", "match": "regex" },
+    { "id": "http_port", "category": "WISSEN", "title": "Standard-Port HTTPS",
+      "prompt": "Welchen TCP-Port verwendet HTTPS standardmäßig? Nenne nur die Zahl.",
+      "expected": "443", "match": "exact" },
+    { "id": "sequence", "category": "LOGIK", "title": "Zahlenfolge",
+      "prompt": "Setze die Folge fort: 2, 6, 12, 20, 30, ? – Welche Zahl kommt als Nächstes?",
+      "expected": "42", "match": "exact" }
+  ]
+}

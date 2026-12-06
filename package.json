@@ -1,0 +1,53 @@
+{
+  "name": "modeldna",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx server.ts",
+    "start": "tsx server.ts",
+    "build": "vite build",
+    "preview": "vite preview",
+    "clean": "rm -rf dist server.js",
+    "lint": "tsc --noEmit",
+    "test": "tsx --test src/core/dnaEngine.test.ts src/core/cohortScreening.test.ts src/core/laborSuite.test.ts src/core/customTasks.test.ts",
+    "screening": "tsx scripts/run-screening.ts",
+    "screening:report": "tsx scripts/screening-report.ts",
+    "screening:compare": "tsx scripts/screening-compare.ts",
+    "typecheck": "tsc --noEmit",
+    "screening:nachweis": "tsx scripts/screening-nachweis.ts",
+    "labor": "tsx scripts/run-labor.ts",
+    "labor:report": "tsx scripts/labor-report.ts",
+    "labor:custom": "tsx scripts/run-labor.ts --custom-only"
+  },
+  "dependencies": {
+    "@google/genai": "^3.6.1",
+    "@tailwindcss/vite": "^4.3.3",
+    "@types/better-sqlite3": "^9.6.0",
+    "@vitejs/plugin-react": "^6.1.1",
+    "better-sqlite3": "^13.2.0",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "lucide-react": "^0.546.0",
+    "motion": "^12.23.24",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "vite": "^8.3.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "autoprefixer": "^10.4.21",
+    "esbuild": "^0.28.2",
+    "tailwindcss": "^4.3.3",
+    "tsx": "^4.21.0",
+    "typescript": "^7.0.2"
+  },
+  "description": "ModelDNA by Rubyn AI – lokales Benchmarking, Profiling und Evaluierung von LLMs (Ollama)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  }
+}
