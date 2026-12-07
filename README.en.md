@@ -172,3 +172,7 @@ npm run build     # production build of the UI
 ## License
 
 MIT, see [LICENSE](LICENSE).
+
+---
+
+Ideas, concepts and implementations in collaboration with Richel Vedder.

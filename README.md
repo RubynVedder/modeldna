@@ -170,3 +170,7 @@ npm run build     # Produktions-Build der Oberfläche
 ## Lizenz
 
 MIT, siehe [LICENSE](LICENSE).
+
+---
+
+Ideen, Konzeptionen und Umsetzungen in Zusammenarbeit mit Richel Vedder.
