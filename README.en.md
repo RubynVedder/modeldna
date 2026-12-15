@@ -10,6 +10,10 @@ Local lab for **benchmarking, profiling and structured evaluation of LLMs** runn
 
 **All features in 3½ minutes:** test lab, comparison arena, 21-model comparison, cohort screening, reports – https://youtu.be/EFpi6NY6OUY
 
+## 📦 Download
+
+**[Release v1.0.0](https://github.com/RubynVedder/modeldna/releases/tag/v1.0.0)** – source code as ZIP, installation see below.
+
 ## What ModelDNA does
 
 | Area | Content |

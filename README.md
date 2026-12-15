@@ -10,6 +10,10 @@ Lokales Labor zum **Benchmarking, Profiling und zur strukturierten Evaluierung v
 
 **Alle Funktionen in 3½ Minuten:** Prüflabor, Vergleichs-Arena, 21-Modelle-Vergleich, Kohorten-Screening, Berichte – https://youtu.be/EFpi6NY6OUY
 
+## 📦 Download
+
+**[Release v1.0.0](https://github.com/RubynVedder/modeldna/releases/tag/v1.0.0)** – Quellcode als ZIP, Installation siehe unten.
+
 ## Was ModelDNA macht
 
 | Bereich | Inhalt |
