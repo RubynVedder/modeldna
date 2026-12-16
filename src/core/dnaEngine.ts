@@ -2562,6 +2562,16 @@ ${modelTag}`)[0];
     const identity = this.getModelIdentity(model.id);
     const promptVersion = this.getPromptVersions(model.id).find((v) => v.id === envelope.promptVersionId)!;
 
+    // Synthetische Antworten nur für Modelle am eingebauten Prüf-Provider – nie für echte Modelle
+    // (Ollama/llama.cpp/OpenAI-kompatibel). Sonst würde eine erfundene Antwort als Modellleistung gewertet.
+    if (!params.externalResponseOverride) {
+      const prov = this.getProviders().find((p) => p.id === model.providerId);
+      if (!prov || prov.type !== 'deterministic-lab-runtime') {
+        throw new Error(
+          `Keine echte Modellantwort für ${model.name} (Provider ${prov?.type ?? model.providerId}) – synthetische Antworten sind nur für den Prüf-Provider erlaubt.`
+        );
+      }
+    }
     const synth =
       params.externalResponseOverride ||
       synthesizeDeterministicLabResponse({
@@ -3133,16 +3143,28 @@ ${modelTag}`)[0];
 
       // Scenario 9: Benchmark-Ergebnisse werden reproduzierbar gespeichert.
       recordScenario(9, 'Benchmark-Ergebnisse werden reproduzierbar in SQLite gespeichert', () => {
+        // Eigenes Prüfmodell am Prüf-Provider: synthetische Antworten nie unter dem Namen eines echten Modells.
+        const probe = qaEngine.addModel({
+          name: 'QA-Prüfmodell (synthetisch)', modelTag: 'qa-probe', providerId: 'provider-lab-deterministic',
+          roleName: 'QA', description: 'Nur für den Selbsttest', domain: 'QA', systemPrompt: 'QA-Prüfmodell.',
+        });
+        // Echte Modelle dürfen ohne echte Antwort keinen Benchmark erhalten
+        let blocked = false;
+        try {
+          qaEngine.executeExperimentSync({ experimentType: 'BENCHMARK', benchmarkId: 'bench-coding-01',
+            modelId: 'model-qwen-coder-32b', memoryInjectionEnabled: true });
+        } catch { blocked = true; }
+        if (!blocked) throw new Error('Synthetische Antwort für ein echtes Modell wurde nicht blockiert');
         const exp1 = qaEngine.executeExperimentSync({
           experimentType: 'BENCHMARK',
           benchmarkId: 'bench-coding-01',
-          modelId: 'model-qwen-coder-32b',
+          modelId: probe.id,
           memoryInjectionEnabled: true,
         });
         const exp2 = qaEngine.executeExperimentSync({
           experimentType: 'BENCHMARK',
           benchmarkId: 'bench-coding-01',
-          modelId: 'model-qwen-coder-32b',
+          modelId: probe.id,
           memoryInjectionEnabled: true,
         });
         if (
